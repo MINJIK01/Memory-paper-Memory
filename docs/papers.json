@@ -7301,7 +7301,7 @@
 "cs.AI"
 ],
 "primary": "cs.AI",
-"relevance": 0.86,
+"relevance": 0.861,
 "matched": [
 "long-term memory"
 ],
@@ -7326,5 +7326,121 @@
 "episodic memory"
 ],
 "added": "2026-12-04"
+},
+{
+"id": "2612.06712",
+"url": "http://arxiv.org/abs/2612.06712v1",
+"title": "EBM: Evolving Belief Memory for Continual Learning Agents",
+"abstract": "Continual learning agents operating in environments with shared latent structure may need to carry forward reusable propositions whose evidential support remains incomplete at task boundaries. Most existing non-parametric approaches preserve raw interaction histories or compress experience into persistent solutions, strategies, or memories, leaving the evolving belief status of environment-level propositions largely implicit. We introduce Evolving Belief Memory (EBM), a non-parametric continual-learning framework that couples task-directed proposition proposal and evidence-based validation with a persistent belief state. EBM represents each belief as an environment-level proposition together with its current status and associated interaction evidence. We evaluate EBM on adapted continual Database and Poker environments. Across three backbone models, EBM achieves the highest mean reward among the compared methods on Database and remains competitive on Poker, without substantial additional inference overhead. Replay experiments demonstrate that EBM's learned belief state transfers useful knowledge to a fresh memoryless solver even without access to raw cross-task interaction history. Further analyses establish the importance of retaining unresolved propositions across task boundaries, showing that hypotheses can contribute to future task solving before sufficient evidence is available to validate them. These results highlight the value of explicitly maintaining revisable, evidence-grounded beliefs as a persistent learning state for continual language agents.",
+"published": "2026-12-04",
+"authors": [
+"Jiawei Ren",
+"Zefan Cai",
+"Junjie Hu"
+],
+"cats": [
+"cs.AI",
+"cs.LG"
+],
+"primary": "cs.AI",
+"relevance": 0.853,
+"matched": [],
+"added": "2026-12-07"
+},
+{
+"id": "2612.06943",
+"url": "http://arxiv.org/abs/2612.06943v1",
+"title": "DoubtMem: Operation-Level Faithfulness Rewards for Hallucination-Resistant Memory Extraction",
+"abstract": "Large language model (LLM) agents that serve the same user across sessions rely on persistent memory, built through a pipeline in which extraction writes memory entries, update revises them, and question answering retrieves them to respond. This pipeline is vulnerable to memory hallucination at the extraction stage, where an agent may fabricate an unstated fact or mistake an assistant suggestion for a user preference. The unsupported entry enters the bank, propagates through later updates and retrieval, and corrupts downstream answers. Current RL-based memory agents are trained only with outcome rewards such as final QA accuracy, so a hallucinated memory that happens to support a correct answer is rewarded the same as a faithful one, leaving extraction-stage hallucination unsupervised. We close this gap by formulating reliable memory formation as operation-level faithfulness optimization, which moves supervision from the delayed final answer to the operation where an error first enters the bank. We propose DoubtMem, a framework that learns a faithful memory transition policy by supervising each memory operation at the point where it is taken. The policy verifies the source and grounding of each candidate before acting, and each operation type is optimized on a separate faithfulness axis, so feedback reaches the exact action that introduced an error, with no downstream QA used as a training signal. On HaluMem, DoubtMem attains 68.00\\% QA accuracy with an 11.83\\% hallucination rate, confirming that operation-level faithfulness supervision improves both memory reliability and end-task utility.",
+"published": "2026-12-04",
+"authors": [
+"Zepeng Bao",
+"Tao Ruan",
+"Sheng Yan",
+"Luowen Liu",
+"Kun Huang",
+"Qianlong Xie",
+"Xingxing Wang",
+"Tieyun Qian"
+],
+"cats": [
+"cs.CL",
+"cs.AI"
+],
+"primary": "cs.CL",
+"relevance": 0.865,
+"matched": [],
+"added": "2026-12-07"
+},
+{
+"id": "2612.06827",
+"url": "http://arxiv.org/abs/2612.06827v1",
+"title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+"abstract": "Large language model agents rely on external memory to sustain tasks across interactions. Changing a source record, however, may leave information in summaries, plans, or task outputs, creating a tension between memory control and task continuity. We present an experimental framework and a 600-scenario benchmark covering three history types and four operations: deletion, invalidation, supersession, and isolation. It includes 1,900 normal tasks and 4,550 independent diagnostic queries. We measure behavioral violations, task completion, and joint success, comparing four memory-management approaches on two models and Record Control with Full History across model families and parameter scales on a shared, stratified subset. We also examine maintenance of summaries, plans, and task outputs. Letta achieves the lowest overall behavioral violation rate on both main models, reducing violations relative to Full History by 2.1 percentage points on Qwen3.8-27B and 0.3 on Gemma 4 31B IT, while task completion rises by 1.9 points on Qwen but falls by 16.8 on Gemma. Record Control achieves the highest joint success on Qwen, exceeding Full History by 10.5 points; Full History performs best on Gemma. On Gemma, maintaining derived objects alongside source-record control improves joint success over Record Control by 3.1 and 10.9 points in the main-benchmark and cross-model-subset ablation samples, respectively. Disabling summary maintenance reduces joint success by 5.9 and 13.2 points relative to full maintenance in these samples. These findings show that memory control depends on both source-record changes and the information agents carry forward into subsequent tasks.",
+"published": "2026-12-04",
+"authors": [
+"Xuewen Wang",
+"Ziao Chen",
+"Jiaying Lei",
+"Zhengyang Lu",
+"Qianhong Wen",
+"Junhao Chen",
+"Qiang Huang",
+"Rui Qian",
+"Sizhu Wu"
+],
+"cats": [
+"cs.AI"
+],
+"primary": "cs.AI",
+"relevance": 0.908,
+"matched": [],
+"added": "2026-12-07"
+},
+{
+"id": "2612.07503",
+"url": "http://arxiv.org/abs/2612.07503v1",
+"title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
+"abstract": "Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requirements they jointly satisfy. We formulate task-capability-recoverable collective memory (TCRM), which evaluates memory placement by the survival of sufficient evidence paths under storage budgets and access permissions. CORE-MAS implements this objective through three coordinated mechanisms: TW-Hyper represents task evidence as provenance-annotated AND/OR structures; CWRA allocates records and evidence bundles by their fault-weighted coverage gain; ECCR verifies retrieved records and performs one targeted retrieval round to recover stored evidence omitted from the initial responses. On a controlled procurement benchmark, CORE-MAS improves fault-weighted task accuracy over replication-based and task-aware baselines by 12.9--23.5 percentage points with Qwen3-4B and 13.0--28.8 points with deepseek-chat across the two evaluated budgets (no-fault plus the three amnesia conditions averaged); excluding the near-no-op compliance loss, the gain over frequency replication at the 80% budget is 21.8 / 26.0 points. At the 80% budget its estimated gains over traditional single-copy placement are 5.2 and 2.8 points; at the 100% budget its accuracy is within one point of the oracle-informed reference. Ablations identify the combined bundle and local search procedure and cross-agent recovery as the main contributors; scalability, permission controls, and two adapted real benchmarks examine how these gains depend on the storage setting and evidence representation.",
+"published": "2026-12-04",
+"authors": [
+"Qun Xu",
+"Wenhao Liu"
+],
+"cats": [
+"cs.AI"
+],
+"primary": "cs.AI",
+"relevance": 0.875,
+"matched": [],
+"added": "2026-12-07"
+},
+{
+"id": "2612.06745",
+"url": "http://arxiv.org/abs/2612.06745v1",
+"title": "Persona-Conditioned Memory Construction for Long-Term Role-Playing Agents",
+"abstract": "Persistent role-playing requires more than retrieving past events: an agent must remember how those events relate to its assigned character. Existing memory systems commonly preserve neutral facts, leaving such interpretation to response generation. We study persona-conditioned memory construction through RoleMemo, a dataset with separate training and evaluation splits for reasoning over dispersed evidence in long conversations. Its four reasoning tasks evaluate factual retrieval and the interpretations needed for in-character responses. Evaluation on RoleMemo exposes critical limitations of persona-agnostic frameworks. We thus propose DualMem, which stores facts and persona-conditioned insights as linked memory components. A 4-billion-parameter construction model learns this process through supervised fine-tuning and reinforcement learning. On RoleMemo, the trained model outperforms the evaluated zero-shot memory frameworks driven by DeepSeek-V3.2 on factual recall, insight recall, and overall role-playing response quality. We further analyze construction cost, model choice, memory organization, and retrieval depth. Code and data are publicly available at https://github.com/Collab-Gen/RoleMemo.",
+"published": "2026-12-04",
+"authors": [
+"Rongsheng Zhang",
+"Ruofan Hu",
+"Weijie Chen",
+"Jiji Tang",
+"Shengyang Xu",
+"Junnan Ren",
+"Tangjie Lv",
+"Tao Jin",
+"Zhou Zhao"
+],
+"cats": [
+"cs.CL",
+"cs.IR"
+],
+"primary": "cs.CL",
+"relevance": 0.867,
+"matched": [
+"persona + memory"
+],
+"added": "2026-12-07"
 }
 ]
