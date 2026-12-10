@@ -7969,5 +7969,118 @@
 "relevance": 0.921,
 "matched": [],
 "added": "2026-12-09"
+},
+{
+"id": "2612.14626",
+"url": "http://arxiv.org/abs/2612.14626v1",
+"title": "Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents",
+"abstract": "Long-term memory is essential for agents operating across extended interactions. Recent systems increasingly implement this capability through elaborate architectures, including graphs, hierarchies, operating-system abstractions, and multi-agent controllers. However, many still construct memory by extracting atomic records from individual turns or overlapping windows and reconnecting them afterward. This atomize-then-reconnect workflow creates two problems. First, reliable extraction often requires surrounding dialogue, so the same context is repeatedly supplied across generative writes, increasing construction cost. Second, separately writing facts extracted from the same local event within a complex memory architecture can scatter atomic evidence across different memories, discarding natural temporal locality without ensuring accurate reconnection. To jointly address both problems, we introduce Multi-Granular Tree Memory (MGTM), a simple two-level architecture built around temporal locality. MGTM partitions the interaction stream into disjoint adjacent write units. Each unit is processed once to produce a parent summary and its atomic child facts. At query time, a summary hit contributes all child facts to the candidate pool, while dense and BM25 retrieval supplies cross-unit evidence. This design reduces write cost while exploiting temporal locality. Across three benchmarks spanning textual and visual memory, MGTM achieves leading LLM-judge scores using at most 22.3% of the write-stage generative tokens of many comparably accurate memory baselines, showing that efficient long-term memory need not require complex global structures.",
+"published": "2026-12-09",
+"authors": [
+"Qixuan Sun",
+"Yue Que",
+"Bowei He",
+"Li Yifei",
+"Wenchang Situ",
+"Dihang Yang",
+"Qinglong Yang",
+"Jin Guo",
+"Chen Ma"
+],
+"cats": [
+"cs.CL"
+],
+"primary": "cs.CL",
+"relevance": 0.903,
+"matched": [
+"long-term memory"
+],
+"added": "2026-12-10"
+},
+{
+"id": "2612.14714",
+"url": "http://arxiv.org/abs/2612.14714v1",
+"title": "Visitor Acceptance of a Hybrid Human-AI Walking Tour",
+"abstract": "Conversational technologies are reshaping heritage interpretation, yet field evidence from live guided tours remains scarce. This paper presents an exploratory pilot study of a hybrid human-AI walking tour in Valletta, Malta, in which visitors conversed with large language model (LLM) personas of historical figures alongside a licensed human guide. Post-tour questionnaires (n = 34) measured omnichannel seamlessness, parasocial interaction, narrative transportation, and perceived informational value, all showing strong internal consistency (alpha = .85-.88). Results reveal a satisfaction-preference paradox. Nearly all visitors (97%) rated the experience positively, yet a majority (53%) still preferred purely human-guided tours and only 18% preferred the hybrid format. Parasocial interaction with the historical persona, not technical seamlessness, was associated with both satisfaction and format preference. The setting constitutes a most likely case. Respondents were predominantly frequent AI users drawn from one of the EU's most AI-adopting populations, suggesting the relational barrier identified here generalises a fortiori to less AI-primed markets. Implications for persona-centred design and for the guiding profession are discussed.",
+"published": "2026-12-09",
+"authors": [
+"Mark Bugeja",
+"Matthew Kenely",
+"Matthew Mangion",
+"Dylan Seychell"
+],
+"cats": [
+"cs.AI",
+"cs.CY",
+"cs.HC"
+],
+"primary": "cs.AI",
+"relevance": 0.764,
+"matched": [
+"persona + consistency"
+],
+"added": "2026-12-10"
+},
+{
+"id": "2612.14993",
+"url": "http://arxiv.org/abs/2612.14993v1",
+"title": "OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision",
+"abstract": "Personalized agents are designed to support users over extended horizons by maintaining coherent memories of user preferences and behaviors that align with users' evolving goals. Existing learning-based approaches predominantly cast memory management as a long-horizon reinforcement learning (RL) problem driven by sparse terminal rewards. However, trajectory-level feedback suffers from severe temporal credit assignment across dozens of dialogue chunks, provides insufficient fine-grained operational guidance on whether to create or update entries, and incurs prohibitive query-time latency or off-policy state drift. We propose OPSDM, a framework that reformulates long-horizon personalized memory construction into chunk-wise on-policy self-distillation with dense, token-level supervision. Since intermediate memory operations lack ground-truth labels, we design a dual-perspective privileged information constructor: forward consistency analysis audits semantic overlaps against retrieved historical memories to arbitrate between targeted updates and new creations, while backward utility forecasting anticipates future user queries to retain downstream-critical details. Synthesized via closed-loop draft verification, this guidance conditions a frozen privileged teacher to supervise the student's on-policy rollouts at the token level. Furthermore, to eliminate prefix covariate shift induced by evolving memory states, we introduce online student replay, which dynamically reconstructs causal prefix memory banks under the current student policy. Experiments on the personalized memory benchmarks show that OPSDM outperforms retrieval-based methods and existing memory systems, thereby validating the effectiveness of on-policy self-distillation for agent memory.",
+"published": "2026-12-09",
+"authors": [
+"Shuochen Liu",
+"Na Luo",
+"Yuhao Chen",
+"Junda Lin",
+"Derong Xu",
+"Haotian Zhang",
+"Xiangyu Zhao",
+"Li Zeng",
+"Tong Xu"
+],
+"cats": [
+"cs.AI"
+],
+"primary": "cs.AI",
+"relevance": 0.865,
+"matched": [
+"persona + memory",
+"persona + consistency"
+],
+"added": "2026-12-10"
+},
+{
+"id": "2612.14007",
+"url": "http://arxiv.org/abs/2612.14007v1",
+"title": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
+"abstract": "The memory mechanisms of large language model (LLM)-based agents enable cross-episode self-improvement, expanding their ability to automate the end-to-end process of machine learning (ML) research and development (R&D). However, existing ML engineer agents typically promote or demote hypotheses in memory based on the final outcome of the episode in which they are tested. Such outcome-based memory updates are highly confounded: a negative outcome may result from factors unrelated to the hypothesis itself, causing valid hypotheses to be incorrectly demoted and permanently excluded from subsequent research. We refer to genuinely valid hypotheses that receive a confounded negative outcome in an R&D episode as false-negative hypotheses. In this paper, we propose DEC-MEM, a principled memory mechanism for deconfounding episode outcomes. When an R&D episode yields a negative outcome, DEC-MEM first counterfactually probes the episode to identify the causes of the outcome, collecting thorough evidence within a minimal computational budget. We then employ a write policy that stores each hypothesis together with the attributed causes of the outcome and supporting evidence to guide future R&D episodes. During memory retrieval in future episodes, we rank stored memory items using a novel metric that uncovers items associated with confounded negative outcomes, giving their hypotheses an opportunity to be re-examined rather than permanently discarded. In addition, we propose novel evaluation metrics to quantify how well a memory mechanism identifies false-negative hypotheses and re-examines them in later episodes. Extensive experiments across R&D streams show that DEC-MEM identifies false-negative hypotheses more effectively than state-of-the-art baselines and improves cumulative R&D performance by re-examining these hypotheses.",
+"published": "2026-12-08",
+"authors": [
+"Yinhan He",
+"Wendy Zheng",
+"Zaiyi Zheng",
+"Lifeng Wang",
+"Renjie Song",
+"Daqi Pei",
+"Zexin Zhuang",
+"Jin Zhu",
+"Ziliu Li",
+"Liang Wu",
+"Santanu Kolay",
+"Vivek Bitla",
+"Zhen Chen",
+"Sandeep Pandey",
+"Luke Simon",
+"Cassie Dong",
+"Jundong Li"
+],
+"cats": [
+"cs.LG",
+"cs.AI"
+],
+"primary": "cs.LG",
+"relevance": 0.871,
+"matched": [],
+"added": "2026-12-10"
 }
 ]
