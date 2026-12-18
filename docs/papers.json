@@ -8686,5 +8686,311 @@
 "relevance": 0.875,
 "matched": [],
 "added": "2026-12-17"
+},
+{
+"id": "2612.27857",
+"url": "http://arxiv.org/abs/2612.27857v1",
+"title": "When Can We Trust LLM Personas? Stress-Testing Behavioral Validity Beyond a Single Scenario",
+"abstract": "Large language models (LLMs) are increasingly used to simulate persona-conditioned human behavior. However, whether behavioral fidelity observed in a single scenario transfers to new environments remains underexplored. We study this question in cold-start e-commerce advertising, using real Google Ads outcomes as ground truth for segment-level click behavior. Starting from a persona simulator developed on one product, we freeze its configuration and evaluate it under temporal and product shifts. Under a four-month temporal shift on the same product, the simulator remains relatively robust, achieving an MAE of 31.2, 53% lower than the best tested cold-start non-LLM baseline. In contrast, it fails to transfer reliably across two held-out products, producing errors approximately 16x and 1.8x those of their respective best non-LLM baselines. Additional stress tests show that reversing the injected behavioral cue substantially alters population ordering, prompt paraphrases can yield large performance variation, and calibration can fail across LLMs. These results show that strong in-scenario accuracy does not by itself establish behavioral validity, motivating evaluation across held-out scenarios, behavioral-prior interventions, prompts, and models.",
+"published": "2026-12-17",
+"authors": [
+"Jiwoo Choi",
+"In Ik Lee",
+"Woo Sung Seo",
+"Minho Lee",
+"Yun Young Choi"
+],
+"cats": [
+"cs.LG",
+"cs.AI"
+],
+"primary": "cs.LG",
+"relevance": 0.852,
+"matched": [],
+"added": "2026-12-18"
+},
+{
+"id": "2612.28679",
+"url": "http://arxiv.org/abs/2612.28679v1",
+"title": "The Non-Player Character Bank",
+"abstract": "A designed world, however beautiful, is still a script. Open-world games have mastered immersion through narrative, art, and music, yet their inhabitants remain bounded by authored conversations and relationship branches. Game players want more: randomness, free conversation and dynamic relationships. Large language models have begun to loosen the script, but between a model that talks and a character that lives, the distance is still wide. We present the Non-Player Character Bank (NPCBank), an ecosystem for crossing it. NPCBank Data grounds characters in source evidence and turns them into structured dialogue cases; NPCBank Web makes the resulting characters, evidence, and evaluation contracts open to inspection and annotation; and NPCBank Lab presents a demo game for testing interactions with model-based NPCs. NPCBank is based on a capability ontology, a contract-based case schema, and a construction agent that turns source material into character representations and dialogue cases. The first release contains 20,655 cases for 37 NPCs across seven games, covering 21 dialogue capabilities. Building on NPCBank, we formulate three challenges: supplied-state role-play, consumer-GPU inference, and long-horizon persistence. We find that models fail on different capabilities, consumer configurations expose distinct quality--memory and quality--latency trade-offs, and role-play remains fragile over long interactions. We release NPCBank as a foundation for building interactive characters across computational character modeling and game AI.",
+"published": "2026-12-17",
+"authors": [
+"Xiao Zhang",
+"Qianru Meng",
+"Huiyuan Lai"
+],
+"cats": [
+"cs.AI",
+"cs.CL",
+"cs.GT",
+"cs.HC"
+],
+"primary": "cs.AI",
+"relevance": 0.877,
+"matched": [],
+"added": "2026-12-18"
+},
+{
+"id": "2612.29118",
+"url": "http://arxiv.org/abs/2612.29118v1",
+"title": "Quantifying Modality Contribution in Continuous User Memory",
+"abstract": "Personalized desktop agents must transform continuous, multimodal traces of user activity into a memory that contains enough useful information for retrieval while remaining compact over time. However, it remains unclear which observation modalities capture the most useful user knowledge, how complementary those modalities are, and how repeated observations should be consolidated without losing meaningful updates or recurring behavior. Our work quantifies how different modalities contribute to persistent memory representations and proposes methods for consolidating complementary modality-specific information into a compact and compute-efficient combination of modalities. We evaluate four desktop modalities: screen pixels, OCR text, accessibility trees, and interaction metadata, individually and in combinations. We additionally compare four proposition-merging strategies that reduce redundancy, incorporate temporal information, and control memory growth. Because repeated observations may restate existing knowledge, reflect updates, or capture recurring patterns, effective consolidation must distinguish redundant from novel, updated, and cyclic information. Our results show that Screen and OCR are the most accurate and stable individual modalities, with further gains from all pairwise combinations. At the same time, accessibility trees combined with interaction metadata offer the best overall trade-off between performance and computational efficiency. These findings highlight the complementary roles of modality selection and memory consolidation: modalities determine what user knowledge is captured, while consolidation determines what persists over time. Quantifying modality contribution together with proposition consolidation provides a principled basis for building compact, informative user representations for personalized and agentic information retrieval systems.",
+"published": "2026-12-17",
+"authors": [
+"Yurii Laba",
+"Kyrylo Yemets",
+"Viktor Zozulia",
+"Yana Kurliak",
+"Mariya Hirna"
+],
+"cats": [
+"cs.AI",
+"cs.CL",
+"cs.HC",
+"cs.IR"
+],
+"primary": "cs.AI",
+"relevance": 0.85,
+"matched": [
+"persona + memory"
+],
+"added": "2026-12-18"
+},
+{
+"id": "2612.28175",
+"url": "http://arxiv.org/abs/2612.28175v1",
+"title": "WeLA: Everything as Evidence for Local Personal Agents",
+"abstract": "Long-term personal data offers rich opportunities for personalized assistance, yet trustworthy local analysis remains difficult: relevant evidence is scattered across heterogeneous sources and timelines, while on-device agents operate with bounded context and memory. Existing retrieval, memory, and context-management methods offer complementary mechanisms, yet jointly supporting record-level provenance, prior-evidence recovery, and cross-source coverage under on-device constraints remains underexplored. We propose WeLA, an evidence-grounded on-device agent for personal world understanding, formulated as a Verifiable Evidence Bottleneck: under a bounded active context, the agent must expose sufficient evidence for current reasoning while preserving complete task evidence for later verification and recovery. WeLA combines WeLA-H, an evidence runtime that registers observations in an addressable evidence ledger and uses a built-in evidence-role classifier on the shared backbone to inform evidence admission, activation, recycling, and recovery, with WeLA-R, an outcome-gated trajectory reward where answer quality sets the ceiling and citation and retrieval quality determine retained credit, trained alongside a separate classification loss for the evidence-role classifier. We further construct WeTrace, a synthetic personal-world dataset of 238 personal worlds, 657K life events, 785K records across five sources, and 38K closed-evidence tasks, 66% requiring multiple sources. Under limited context budgets, WeLA-H achieves the highest Macro Evidence F1 among competing context-management harnesses; on evaluated backbone models, WeLA delivers an average relative improvement of 26.8% across six metrics covering answer quality and evidence grounding. The data and models will be available after internal approval.",
+"published": "2026-12-17",
+"authors": [
+"Zhiqiang Yuan",
+"Jinzhe Liu",
+"Liwei Yang",
+"Yang Liu",
+"Qiwei Yan",
+"Zhongyan Hou",
+"Yu Qiu",
+"Xudong Yan",
+"Peixiang Luo",
+"Jiapei Zhang",
+"Ying Deng",
+"Jie Zhou",
+"Jinchao Zhang"
+],
+"cats": [
+"cs.AI",
+"cs.CL",
+"cs.IR",
+"cs.SE"
+],
+"primary": "cs.AI",
+"relevance": 0.793,
+"matched": [
+"persona + memory"
+],
+"added": "2026-12-18"
+},
+{
+"id": "2612.28614",
+"url": "http://arxiv.org/abs/2612.28614v1",
+"title": "Substrate Before Synthesis: Facts, Abstractions, Perspectives, and Goals as a Provenance-Typed Memory for Agent Continuity",
+"abstract": "What should an agent keep when its context resets? We propose substrate before synthesis, a design principle that preserves observations verbatim and links each conclusion to its evidence. Proxiima implements this principle in a typed memory model (FAP+G) that distinguishes recorded Facts, derived Abstractions, attributed Perspectives, and Goals. We test how well agents retrieve Facts, whether Abstractions help locate them, and what agents still disclose after related records are removed. Across 15 pre-specified question-answering runs on LongMemEval-S and LoCoMo, changing the judge alone shifted accuracy by 2.0-8.4 percentage points. On LoCoMo, our primary judge (Codex) scored Haiku 5.5 at 83.57% with 20 retrieved turns and 75.06% with the full captioned transcript. Retrieval reduced the mean prompt length from 40,620 to 2,274 tokens. The two pipelines used different prompts, and lexical overlap metrics favored the full transcript. Switching to Sonnet 5.5 over the same stored Facts improved accuracy on both benchmarks without re-ingestion. At a limit of 26 retrieved items, using session summaries only to locate source turns yielded no reliable advantage over searching the Facts directly. On BEMULA lite, Proxiima retracted all 165 listed descendants of the targeted Facts. Among 69 eligible responses, the Haiku judge flagged 28 disclosures of forgotten information and the Sonnet judge flagged 23. These results support verbatim retrieval as a baseline for evaluating synthesis. Whether preserving Perspectives and Goals improves decisions across context resets remains an open question.",
+"published": "2026-12-17",
+"authors": [
+"Heinrich von Helmolt"
+],
+"cats": [
+"cs.AI",
+"cs.CL"
+],
+"primary": "cs.AI",
+"relevance": 0.856,
+"matched": [],
+"added": "2026-12-18"
+},
+{
+"id": "2612.28115",
+"url": "http://arxiv.org/abs/2612.28115v1",
+"title": "Retrieval-Augmented Memory Is Not Enough: The Monotonic Retrieval Paradox in Long-Term Conversations",
+"abstract": "Conversational validity is non-monotonic: a later utterance can invalidate an earlier commitment. Candidate-local retrieval support moves the other way, since extending the history cannot lower a stored item's score unless its record is rewritten or the scorer reads supersession relations. We call the mismatch the Monotonic Retrieval Paradox (MRP): a superseded commitment loses validity, keeps its support, and can outrank its replacement. Our position: a relevance-only path cannot guarantee current validity unless supersession information is represented and consumed before generation, and where stored state is rewritten the burden moves to verification prevailing evaluations cannot supply. Verification requires a conjunctive four-stage contract, detection through readout, which a paired intervention audit measures stage by stage. An LLM extraction memory escapes score invariance at ingest and meets our supersession marker on all 30 single-event items, yet serves a superseded value in 46\\% of eight-relation conversations. A snapshot arm isolates composition failure: all 400 revisions reach the store, and of 37 conversations whose every update is marked, 2 answer correctly. A closed-family, single-slot state machine reaches 100\\% at every tested depth. Where the transcript underdetermines validity, a total-variation data processing argument gives an error floor no passive design removes, whatever its context length or store. The position therefore has two levels: an engineering failure where explicit evidence is present, and an observational limit, of unmeasured size on real conversations, where it is absent; no universal open-language impossibility claim is made. We specify the retraction-labelled corpus the surveyed benchmarks do not supply, and release our audit protocol and generators.",
+"published": "2026-12-17",
+"authors": [
+"Chi-Jen Wu",
+"Jerry Chun-Wei Lin"
+],
+"cats": [
+"cs.AI"
+],
+"primary": "cs.AI",
+"relevance": 0.897,
+"matched": [],
+"added": "2026-12-18"
+},
+{
+"id": "2612.28330",
+"url": "http://arxiv.org/abs/2612.28330v1",
+"title": "FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration",
+"abstract": "Device-edge collaborative LLM inference under KV-only interfaces, where an on-device small language model shares precomputed key-value caches from long, noisy private histories with a stronger edge LLM while raw text remains local, has become an important paradigm for personalized assistants. Within this collaboration, directly transferring precomputed caches avoids redundant edge prefilling while keeping raw histories on-device. However, through disjoint-donor counterfactual tests and device-unique subset stratification, we reveal that existing cross-model KV baselines readily degenerate into content-insensitive soft prompts on noisy histories, a phenomenon we term faithfulness collapse, while device-edge KV collaboration also faces cross-hop retrieval blind spots and constrained wireless bandwidth. We propose FaithKV, a framework for frozen heterogeneous LLMs centered on restoring faithful, content-dependent KV collaboration. Asymmetric dual-view handshaking and bandwidth-adaptive sparse low-bit uploading deliver relevant cross-hop evidence within wireless budgets, while a manifold-locked anti-shortcut edge translator combining ridge warm-start, native-projection subspace locking, and donor-contrastive training promotes content-dependent reading of transferred states. Across two model families, three heterogeneous model pairs, and five benchmarks, FaithKV uses tens to a few hundred KiB of traffic to deliver the strongest counterfactual faithfulness $Δ_d$ across all open-ended and multiple-choice benchmarks and substantial accuracy gains on multi-hop QA and long-term memory, while clarifying binary-prior and cross-family boundaries.",
+"published": "2026-12-17",
+"authors": [
+"Ziming Dai"
+],
+"cats": [
+"cs.LG"
+],
+"primary": "cs.LG",
+"relevance": 0.817,
+"matched": [
+"persona + memory",
+"long-term memory"
+],
+"added": "2026-12-18"
+},
+{
+"id": "2612.29028",
+"url": "http://arxiv.org/abs/2612.29028v1",
+"title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
+"abstract": "Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scenario-specific prompt engineering and manually configured workflows, where memory operations are tailored to particular tasks. Although effective within their target settings, such designs require repeated policy engineering as memory characteristics and task requirements change. We therefore formulate long-term memory management as instance-conditioned policy specialization over a shared space of executable decisions. We present MemDirector, an adaptive memory-management framework that couples a shared memory execution pipeline with a learnable policy router. Conditioned on the memory context and downstream questions, the router selects a structured skill specifying the writing preference, conflict policy, topic policy, retrieval mode, fusion policy, and answer policy. Each skill component is then dispatched to its corresponding stage of the execution pipeline, enabling finite and verifiable control without relying on free-form instructions. The shared execution pipeline represents information as Faceted Memory Units and organizes related or conflicting units through persistent main and secondary topic links, providing a common substrate on which different skill configurations can be executed. Because optimal skills are not directly annotated, we initialize the router with utility-ranked teacher demonstrations and further optimize it with GRPO using end-to-end question-answering utility and format compliance as rewards. On the full 120-row MemoryAgentBench test set, MemDirector uses a unified, data-source-agnostic prompt to achieve the best performance on seven of ten data sources and a macro-average score of 0.450, 17.5 percentage points above the strongest reproduced system-level baseline.",
+"published": "2026-12-17",
+"authors": [
+"Yukai Wu",
+"Yunpeng Huan",
+"Shuai Zheng",
+"Hongguang Zhu",
+"Zhenfeng Zhu",
+"Chuangchuang Tan",
+"Yao Zhao",
+"Kunlun He"
+],
+"cats": [
+"cs.AI"
+],
+"primary": "cs.AI",
+"relevance": 0.894,
+"matched": [
+"long-term memory"
+],
+"added": "2026-12-18"
+},
+{
+"id": "2612.29329",
+"url": "http://arxiv.org/abs/2612.29329v1",
+"title": "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values",
+"abstract": "Do chatbots predict their users' moral beliefs more accurately when users confide in them more or feel better understood? We surveyed 586 chatbot users in Egypt, India, Kazakhstan, Mexico, Nigeria, and the United States. Across the six samples, 39% to 79% had sought personal advice from a chatbot, and 25% to 56% had told their chatbot something personal they had never told another person. The more often participants confided in their chatbot, the better understood they felt and the better they thought AI advice fit their culture. Although past work finds that AI values most resemble those of Western societies, participants in India felt AI advice fit their culture best and those in the U.S. felt it fit worst. Replies to identical questions varied more across participants' own chatbots than across repeated queries to a model given no personal information, and independent readers judged their chatbots' advice as more personalized. Yet neither feeling understood nor disclosure frequency reliably predicted how well chatbots modeled their users' beliefs. Participants' own chatbots predicted their moral judgments no better than a no-information baseline and less accurately than the average of other participants' answers to each question within the same country sample. Chatbot accuracy was not reliably higher for users who enabled memory or used their chatbot more often or for longer. One possible source of feeling understood is mind perception: participants who saw their chatbot as more capable of feeling (experience) or thinking and planning (agency) trusted it more, felt better understood, and saw AI advice as a better cultural fit. Attributions of at least some capacity for consciousness ranged from 38% (U.S.) to 95% (India). Our findings highlight a gap between the experience of alignment and AI's ability to accurately model human values.",
+"published": "2026-12-17",
+"authors": [
+"Danica Dillion",
+"Beth Anne Helgason",
+"Baihui Wang",
+"Kurt Gray",
+"Mirta Galesic"
+],
+"cats": [
+"cs.CL"
+],
+"primary": "cs.CL",
+"relevance": 0.785,
+"matched": [
+"persona + memory"
+],
+"added": "2026-12-18"
+},
+{
+"id": "2612.29160",
+"url": "http://arxiv.org/abs/2612.29160v1",
+"title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+"abstract": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, supporting models 2.1$\\times$ and 16$\\times$ larger than prior local systems, respectively. It achieves up to 15$\\times$ faster decoding than oMLX, reduces follow-up time-to-first-token from 3 s to below 0.1 s, and reduces the volume of retrieved text returned to the model by 6.3$\\times$. These results show that large-scale personal AI can run locally while users retain control of their data.",
+"published": "2026-12-17",
+"authors": [
+"Zhixuan Liu",
+"Ziyue Xu",
+"Yixing Zhang",
+"Zhuoyu Wu",
+"Yufan Deng",
+"Ruiyang Si",
+"Kewei Zhang",
+"Zhen Dong",
+"Yuqi Su",
+"Daquan Zhou"
+],
+"cats": [
+"cs.AI"
+],
+"primary": "cs.AI",
+"relevance": 0.783,
+"matched": [
+"persona + memory"
+],
+"added": "2026-12-18"
+},
+{
+"id": "2612.29081",
+"url": "http://arxiv.org/abs/2612.29081v1",
+"title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
+"abstract": "Memory selection for large language model (LLM) agents hinges on a fundamental question: How should the value of a memory unit be defined? Existing methods often approximate memory value through relevance or novelty, while generative selectors and learned memory policies can require additional training and interaction. A practical observation is that many real-world agents operate repeatedly within bounded workflow domains, naturally accumulating execution histories over time. Motivated by this setting, we take a decision-centric view and define memory value by its query-conditioned contribution to downstream task utility. Based on this definition, we propose a practical trajectory-grounded Value-aware Memory (VAM) estimator, which directly induces a low-overhead Top-K memory selection method without additional learned selectors and rollouts. First, when does the estimated value meaningfully reflect downstream memory contribution? Second, how much trajectory evidence is enough to make the valuation reliable? We answer the first through an average marginal-contribution interpretation, and the second by deriving a Valuation Reliability Assessment (VRA) method to quantify how strongly the available trajectory evidence supports the reliability of the resulting valuation. Experiments on HotpotQA, ALFWorld, and ToolBench demonstrate a favorable performance-cost trade-off across tool use, multi-hop question answering, and interactive decision making. Cross-task evaluation on ALFWorld further shows that values estimated solely from training-task trajectories support effective memory selection for structurally matched, unseen test tasks, without using test-task trajectories for valuation. Additional analyses show that VRA characterizes trajectory-evidence sufficiency for reliable valuation and that VAM progressively improves downstream utility as execution history accumulates.",
+"published": "2026-12-17",
+"authors": [
+"Hao Zhou",
+"Yan Xin",
+"Mandar Kulkarni",
+"William Xia",
+"Eyong Kim",
+" Jianzhong",
+" Zhang"
+],
+"cats": [
+"cs.AI"
+],
+"primary": "cs.AI",
+"relevance": 0.897,
+"matched": [],
+"added": "2026-12-18"
+},
+{
+"id": "2612.27335",
+"url": "http://arxiv.org/abs/2612.27335v1",
+"title": "Model Compression and Inference Acceleration for Large Language Models: A Survey",
+"abstract": "As large language models (LLMs) scale, multimodal contexts and reasoning chains grow longer. Shared weights dominate static costs, while sequential decoding and growing key-value (KV) caches drive per-request costs. To lower these costs, model compression reduces weight storage or computation offline, while inference acceleration cuts computation and memory traffic at runtime. Most surveys treat the two paradigms separately. Even those covering both offer limited guidance on three questions. When should practitioners choose model compression or inference acceleration? How can they preserve key capabilities? How can they combine methods to improve end-to-end efficiency? To answer these questions, we survey both paradigms from a unified deployment perspective. First, we develop a request-level latency and memory framework linking serving systems to nine method families: quantization, pruning, distillation, low-rank decomposition, efficient architectures, prompt and visual-token compression, KV-cache optimization, speculative decoding, and adaptive computation. Drawing on text and multimodal benchmarks, we show how architecture, batch size, context length, and modality shift bottlenecks and affect end-to-end gains. Second, we explain why stable averages can mask sharp declines in multi-step reasoning, long-range recall, and visual perception. We review safeguards including sensitive-unit protection, nonuniform budget allocation at six levels, error repair, exact verification, and fine-grained testing. Third, we synthesize reported results and mechanism-based assessments in an interaction matrix showing when combinations may amplify speedups, restore accuracy, yield diminishing returns, compound errors, or cause system conflicts. Finally, we derive a four-step deployment workflow for five serving scenarios and outline four open research directions.",
+"published": "2026-12-16",
+"authors": [
+"Weizhong Huang",
+"Yuexiao Ma",
+"Xiawu Zheng",
+"Liujuan Cao",
+"Rongrong Ji"
+],
+"cats": [
+"cs.LG",
+"stat.ML"
+],
+"primary": "cs.LG",
+"relevance": 0.858,
+"matched": [],
+"added": "2026-12-18"
+},
+{
+"id": "2612.27552",
+"url": "http://arxiv.org/abs/2612.27552v1",
+"title": "acumen: optimizing package-specific agentic skills",
+"abstract": "General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills improve agent performance on relevant tasks or whether agents even decide to load them. Here, we introduce acumen, a framework for developing and optimizing package-specific skills through iterative, quantitative evaluation across agent models. acumen measures task success, skill loading, and execution cost on curated tasks and iteratively refines instructions using feedback from agent failures, optionally supported by wiki-style long-term memory. The best-performing version is selected using validation tasks, evaluated on held-out test instances, and can be distributed with the package. We applied acumen to decoupler, a Python package for enrichment analysis of omics data. We generated and optimized skills independently using Claude Fable 5.1 and GPT-6 Astra, and evaluated them across seven agent models from Anthropic and OpenAI. Skills generated from the codebase with a single prompt, without further optimization, provided no significant improvement over the no-skill baseline. In contrast, skills optimized using Claude Fable 5.1 increased mean held-out task success across models from 54% without skills to 93% and the mean skill loading rate from 45% with unoptimized skills to 85%. Optimization improved performance across all seven models and both providers without increasing the mean cost per agent run. Outcomes depended strongly on the optimization model, with skills optimized using GPT-6 Astra achieving mean held-out task success of only 62% and a mean skill loading rate of 56%. These findings establish acumen as a framework for generating, empirically validating, and distributing package-specific agent skills that improve agent reliability when using specialized scientific software.",
+"published": "2026-12-16",
+"authors": [
+"Pau Badia-i-Mompel",
+"Severin Dicks",
+"Tim Treis",
+"Fabian J. Theis",
+"Anshul Kundaje"
+],
+"cats": [
+"cs.AI",
+"cs.SE"
+],
+"primary": "cs.AI",
+"relevance": 0.798,
+"matched": [
+"long-term memory"
+],
+"added": "2026-12-18"
 }
 ]
