@@ -10236,5 +10236,140 @@
 "relevance": 0.886,
 "matched": [],
 "added": "2026-12-29"
+},
+{
+"id": "2612.46553",
+"url": "http://arxiv.org/abs/2612.46553v1",
+"title": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
+"abstract": "Memory systems for LLM agents increasingly let code, rather than the model, decide what a new statement replaces, maintaining one current value per key. This rule is only as good as its keys. We study what a declared schema must provide to make it safe, using Vayl, an open-source memory layer whose rule and schema can be varied independently. With a scripted extractor, the rule removes all stale values left by unlinked updates (200/200 tracks), but fails when names drift and deletes valid items from undeclared lists (600/800). With three real extractors (Claude Haiku 5.5, Claude Sonnet 5.6, Qwen3.5-9B; 22,266 calls; protocol fixed before runs), declaring slots by name alone is worse than declaring nothing for lists: lost valid items rise from 6.1% to 16.7%, 0.6% to 38.3%, and 31.7% to 82.2%. Adding aliases and marking list slots reduces loss to 0%, 0%, and 1.7%. On 200 real changing facts from StaleBench results are mixed. Naming slots loses more current values for two models but slightly fewer for the third, mostly because Claude models hold unmarked contradictions for review. Declaring every slot a list keeps nearly all ended values active for the two models that adopt declared names, and changes little for the third. Letting the newer plain statement win, a rule chosen on these facts and tested on 200 new ones, cuts missed current values from 47% to 3% where a fact has one (Haiku, nothing declared). A schema must therefore state multiplicity, not only names, and the extractor must adopt it. An early pilot comparison with Mem0 and Graphiti is in the appendix.",
+"published": "2026-12-29",
+"authors": [
+"Abhishek Chauhan",
+"Jawid Baktash"
+],
+"cats": [
+"cs.CL"
+],
+"primary": "cs.CL",
+"relevance": 0.855,
+"matched": [],
+"added": "2026-12-30"
+},
+{
+"id": "2612.46397",
+"url": "http://arxiv.org/abs/2612.46397v1",
+"title": "Continual Self-Improvement for Personal Agents",
+"abstract": "Reinforcement learning with verifiable rewards (RLVR) has unlocked strong reasoning and tool-use capabilities in large language models, yet bringing recursive self-improvement (RSI) to personal agents remains constrained by the cost of authoring user-specific tasks and verifiers without eroding general competence. We present an open-source framework for data-free agentic RSI in which a single shared policy acts as both proposer and solver inside isolated, tool-equipped executable environments. To prevent autonomous exploration from collapsing onto familiar topics (knowledge preference), we introduce coverage-oriented curriculum initialization via knowledge trees, local embedding-space seed sampling, and user-supplied context, alongside an experimental parametric memory module (Memory Pendant) coupled through a learned token-level router. Without a curated training set of problems and solutions, self-evolved Qwen3 instruct models at all three scales achieve higher mean scores across ten reasoning, knowledge, and coding benchmarks. The 4B model improves on all ten, gaining 1.73 percentage points on average. On a four-choice prediction task derived from PersonalWAB, a shared adapter trained on other users improves accuracy with the same user context. In a separate experiment, finetuning on each user's own history yields a mean paired gain of 3.33 percentage points across 100 users. We also document historical training failures, parametric memory trade-offs, and an end-to-end engineering audit (pr-world-smoke-3). The environment interfaces, task synthesis pipeline, and training cookbook are available in Twinkle at https://github.com/modelscope/twinkle.",
+"published": "2026-12-29",
+"authors": [
+"Junming Liu",
+"Zhicheng Zhang",
+"Gongsheng Li",
+"Yuze Zhao",
+"Yingda Chen"
+],
+"cats": [
+"cs.AI"
+],
+"primary": "cs.AI",
+"relevance": 0.804,
+"matched": [
+"persona + memory"
+],
+"added": "2026-12-30"
+},
+{
+"id": "2612.45943",
+"url": "http://arxiv.org/abs/2612.45943v1",
+"title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+"abstract": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabling efficient and end-to-end trainable memory management. However, existing native memory architectures often suffer from information loss due to latent compression and limited adaptability due to predefined memory management strategies. To address these challenges, we propose MemGist, a native memory architecture featuring hybrid memory representations and autonomous memory management. MemGist encodes historical information into contextualized hidden states of selected memory tokens that serve both as compact working representations and as native indices for retrieving paired verbatim text, balancing efficiency and information fidelity. Through dedicated memory tokens, MemGist autonomously determines what to retain, when to recall latent memories, and when to retrieve verbatim details, enabling adaptive memory management across diverse scenarios. Through three stages of supervised fine-tuning, MemGist progressively learns to encode and utilize latent memories, autonomously manage memory storage and recall, and retrieve verbatim details when needed. We then employ reinforcement learning to further explore and refine memory management strategies. Across diverse benchmarks, MemGist outperforms other native memory architectures. With a 128K-token history, MemGist achieves a $3.66\\times$ decoding speedup over the full KV cache baseline. Further analysis also shows that MemGist exhibits strong contextualized recall capabilities. These results demonstrate the effectiveness and efficiency of MemGist in long-term memory tasks.",
+"published": "2026-12-29",
+"authors": [
+"Kaining Liu",
+"Wuqiang Zheng",
+"Xiang Yu",
+"Wenjie Wang",
+"Sunhao Dai",
+"Xinyu Lin",
+"Siqi Wu",
+"Yang Zhang",
+"Fuli Feng",
+"Xiangnan He"
+],
+"cats": [
+"cs.CL"
+],
+"primary": "cs.CL",
+"relevance": 0.904,
+"matched": [
+"long-term memory"
+],
+"added": "2026-12-30"
+},
+{
+"id": "2612.46241",
+"url": "http://arxiv.org/abs/2612.46241v1",
+"title": "TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations",
+"abstract": "Long-term memory for multi-party conversations must connect contributions across speakers without losing the original conditions under which they hold. Recent systems organize facts, profiles, or evidence chains, but recovering relevant sources and selecting a complete answer context are different problems. We introduce TandemMem, a sparse-write, tandem-read framework that separates raw retention from contextual annotation and makes note-evidence dependencies explicit during context assembly. At write time, all messages remain searchable, while fixed memory-demand queries select neighborhoods for source-backed context interpretation. At read time, bidirectional retrieval and a single-pass planner collect complementary evidence, while purpose-aware reranking and route-aware composition admit selected notes together with their complete source messages. Under a shared evaluation protocol with GPT-4.1-mini, TandemMem reaches 61.08\\% accuracy on EverMemBench and 54.63\\% on GroupMemBench, outperforming seven baselines while building EverMemBench in 1.51 hours using 0.79M write-input tokens. Ablations further confirm the gains from selective annotation, planning, and source-dependent assembly.",
+"published": "2026-12-29",
+"authors": [
+"Zhengda Jin",
+"Bingbing Wang",
+"Jing Li",
+"Ruifeng Xu",
+"Min Zhang"
+],
+"cats": [
+"cs.CL"
+],
+"primary": "cs.CL",
+"relevance": 0.874,
+"matched": [
+"long-term memory"
+],
+"added": "2026-12-30"
+},
+{
+"id": "2612.45998",
+"url": "http://arxiv.org/abs/2612.45998v1",
+"title": "After the Lookup: Temporal Query Rebasing for Long-Horizon Memory",
+"abstract": "In long-horizon memory tasks, retrieving relevant evidence can itself accomplish part of the reasoning required to answer a user's question. However, presenting the original question alongside the retrieved evidence leaves the language model to determine which operations have already been performed and which remain to be completed. We investigate retrieval as a form of partial query execution and study how the question presented to the language model should evolve as the memory system fulfills parts of the original request. Our starting observation is that extending a history can change the relative temporal offset required to locate a past state while leaving the underlying reading task unchanged. Building on this observation, we introduce Temporal Query Rebasing (TQR), a training-free method that reformulates historical questions relative to the state reached by the memory system. TQR identifies the sequence of events defining the temporal offset and accounts for the portion already resolved during retrieval, allowing the language model to focus on the remaining information request. With Qwen3-4B, TQR outperforms the strongest baselines by 6.28, 6.70, and 21.19 percentage points on Git Commits, Wiki Revisions, and bAbI, respectively. These improvements persist with Qwen3.6-35B-A3B, with which TQR achieves state-of-the-art (SOTA) performance on all three datasets. On ValidMem, TQR outperforms the strongest baseline by 5.58 percentage points.",
+"published": "2026-12-29",
+"authors": [
+"Jiayu Ying"
+],
+"cats": [
+"cs.CL"
+],
+"primary": "cs.CL",
+"relevance": 0.85,
+"matched": [],
+"added": "2026-12-30"
+},
+{
+"id": "2612.46477",
+"url": "http://arxiv.org/abs/2612.46477v1",
+"title": "When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models",
+"abstract": "Memory-dependent manipulation requires robots to act on visual cues that are no longer observable. Existing memory-augmented vision-language-action (VLA) models retrieve history from an external memory bank and add it to the current representation as a gated residual. The gate is expected to control how strongly memory is injected. However, we show that this expectation often fails. Across common designs, the gate degenerates. It either saturates or collapses toward zero, losing its variation across inputs. Control over injection strength then shifts to the memory projection, which undermines the fusion of memory. We trace this to scale coupling between the gate and the projection. Because training constrains only their product, the gate value neither reflects nor bounds injection strength. We propose BIND-VLA, which decouples the direction and magnitude of the memory update. The projection is orthogonalized against the current representation and normalized, so it determines only the update direction. The gate sets the fraction of a fixed update budget. It thus becomes identifiable, and memory injection is explicitly bounded. BIND-VLA also compresses each past timestep into a single memory token and keeps history outside the backbone, leaving the input length unchanged. On nine MIKASA-Robo memory tasks, BIND-VLA reaches 38.4% average success, 6.0 points above dot-product gated fusion with the same architecture. Its gate no longer degenerates, with a coefficient of variation of about 50% compared with below 5% for the dot-product gate. Fixing it to its mean value lowers average success by 9.2 points. When trained on LIBERO, where history is rarely needed, the gate switches memory off, and BIND-VLA matches the memory-free policy at 92.4% versus 92.2%.",
+"published": "2026-12-29",
+"authors": [
+"Huawei Ji",
+"Siting Wang",
+"Yuanhao Sun",
+"Lei Ren",
+"Kun Zhan",
+"Xie Yan",
+"Yuhui Wan",
+"Cheng Deng"
+],
+"cats": [
+"cs.AI"
+],
+"primary": "cs.AI",
+"relevance": 0.828,
+"matched": [
+"memory-augmented"
+],
+"added": "2026-12-30"
 }
 ]
