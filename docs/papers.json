@@ -10371,5 +10371,97 @@
 "memory-augmented"
 ],
 "added": "2026-12-30"
+},
+{
+"id": "2612.48925",
+"url": "http://arxiv.org/abs/2612.48925v1",
+"title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
+"abstract": "Long-horizon LLM agents continually accumulate interaction history, but active context is finite: to continue operating, agents must decide what information to retain as context is compacted, before knowing what future tasks will need. We study this decision as bounded online semantic retention, in which each arriving memory must be rejected or admitted by evicting an incumbent under a fixed budget B. We introduce SAVOR, a Slate-Aware Valuation for Online Retention policy that jointly scores all B+1 potential removals. After a conversation trajectory ends, one-step hindsight judges each removal by how many future tasks the remaining memory can still support, yielding pairwise supervision while keeping inference causal. Across LoCoMo, PersonaMem-v2, and PerLTQA, the best fixed heuristic changes with the stream, and no fixed rule is reliable across all three. Trained jointly, SAVOR closes 37.8%, 39.3%, and 59.4% of the random-to-oracle gap on test trajectories, respectively, outperforming the best heuristic by 19.3, 1.6, and 23.2 points and the best Gemini rater by 14.1, 2.9, and 79.6 points. SAVOR gatekeeps when most arrivals are noise and curates when nearly every memory is evidence, while deciding in 8-12 ms on CPU.",
+"published": "2026-12-30",
+"authors": [
+"William Watson",
+"Nicole Cho"
+],
+"cats": [
+"cs.CL",
+"cs.AI",
+"cs.IR"
+],
+"primary": "cs.CL",
+"relevance": 0.875,
+"matched": [
+"persona + memory"
+],
+"added": "2026-12-31"
+},
+{
+"id": "2612.47959",
+"url": "http://arxiv.org/abs/2612.47959v1",
+"title": "SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory",
+"abstract": "Long-term memory for conversational agents can be formulated as retrieval under a budget, which selects evidence for a question from an extensive history. However, evidence is not always semantically similar to the question, so retrieval requires both semantic and structural information, including long-range relations between topically related turns and local relations between neighboring turns. Existing methods generally extract high-quality structural information with large language models (LLMs) at high cost, whereas efficient alternatives based on dense similarity or keywords miss much indirect evidence. To address this problem, we propose SparseMem, which builds semantic and structural memory from shared learned sparse representations without LLM calls. It encodes each turn as sparsely weighted semantic units that support semantic matching and expose structure: shared units capture long-range relations, while complementary units in neighboring turns capture local relations. Associative retrieval and local contextual matching exploit these relations to recover indirect evidence, which is organized within the budget. Experiments demonstrate that SparseMem outperforms state-of-the-art memory methods on LoCoMo and BEAM 100K, with average relative gains of 9.4\\% in evidence recall and 5.3\\% in answer quality. It also performs comparably to them on LongMemEval. Meanwhile, it builds memory 150 to 3,600 times faster than LLM-based methods.",
+"published": "2026-12-30",
+"authors": [
+"Zhizhuo Yin",
+"Yuyang Wang",
+"Pan Hui"
+],
+"cats": [
+"cs.CL",
+"cs.IR"
+],
+"primary": "cs.CL",
+"relevance": 0.902,
+"matched": [
+"long-term memory"
+],
+"added": "2026-12-31"
+},
+{
+"id": "2612.48363",
+"url": "http://arxiv.org/abs/2612.48363v1",
+"title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
+"abstract": "In-car agents use large language models (LLMs) to interpret user requests and call services such as vehicle control and navigation. They must choose among tools with similar functions, respect safety constraints as vehicle conditions change, and use dialogue and long-term memory to fill in missing details. We introduce MICAR-bench (Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark), a benchmark of 1,000 Chinese-language tasks grounded in five fictional user profiles, life-event timelines, and 300 simulated trips. Its simulator provides a searchable catalog of 500 logical vehicle tools, dynamic vehicle states, persistent memory, and connected services. A unified protocol supports repeated evaluation and trace analysis across agent architectures. We evaluate eight language models and two agent architectures in 45,000 task runs. Reliable execution across repeated runs remains challenging. The best-performing configuration succeeds in all five runs on 75.2% of tasks. With NaiveAgent, Qwen3.8-27B completes 87.8% of tasks at least once in five runs, compared with 11.4% for Qwen3.5-4B (Pass@5). In a controlled test of simple vehicle-control tasks, Qwen3.5-4B echoed earlier replies when dialogue was retained, claiming completion without acting in no-fault histories and reporting the available target tool as busy after earlier failure reports. MICAR-bench provides a testbed for measuring execution reliability and diagnosing failures in in-car agents. We plan to release the task dataset and simulator source code.",
+"published": "2026-12-30",
+"authors": [
+"Xingqun Li",
+"Can Gao",
+"Yongqing Wang",
+"Gang Wang",
+"Li Liu",
+"Ze Yan",
+"Biqing Huang"
+],
+"cats": [
+"cs.AI"
+],
+"primary": "cs.AI",
+"relevance": 0.821,
+"matched": [
+"long-term memory"
+],
+"added": "2026-12-31"
+},
+{
+"id": "2612.48131",
+"url": "http://arxiv.org/abs/2612.48131v1",
+"title": "LGMem: Lightweight Graph Memory for Long-Term Conversational Agents",
+"abstract": "Agents engaged in sustained interactions need to accurately recover dispersed and evolving facts from growing dialogue histories. Existing structured memory systems face two challenges: (1) how to construct memory cost-effectively while preserving fine-grained evidence; and (2) how to reliably obtain sufficient evidence from memory. To address these challenges, we introduce Lightweight Graph Memory (LGMem), a memory framework that combines efficient memory construction with reflection-guided iterative retrieval. During construction, LGMem uses lightweight entity and keyword extraction to incrementally connect original sentences through shared anchors, building graph memory that retains raw dialogue evidence without calls to large language models (LLMs). At query time, LGMem uses local graph propagation to retrieve candidate evidence across sessions and stateful reflection to identify evidence gaps and iteratively refine queries to gather missing evidence. Experiments across multiple benchmarks show consistent QA gains over strong baselines. With GPT-5.6-Luna, LGMem improves QA accuracy on LongMemEval-S by 2.5% relative to the strongest baseline while reducing generative token consumption for memory construction and access by 97.95%. On BEAM, LGMem significantly outperforms the strongest baselines across dialogue histories ranging from 100K to 1M tokens, achieving relative QA score improvements of 8.4%--13.3% and token reductions of 28.2%--84.5%, demonstrating a favorable trade-off between QA performance and token cost.",
+"published": "2026-12-30",
+"authors": [
+"Zhipeng Zhang",
+"Haoran Xiong",
+"Yang Yang",
+"Junbo Wang",
+"Yipeng Yu",
+"Guoqing Chao",
+"Liang Yao"
+],
+"cats": [
+"cs.CL"
+],
+"primary": "cs.CL",
+"relevance": 0.912,
+"matched": [],
+"added": "2026-12-31"
 }
 ]
