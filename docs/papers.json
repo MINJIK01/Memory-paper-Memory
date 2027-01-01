@@ -10463,5 +10463,291 @@
 "relevance": 0.912,
 "matched": [],
 "added": "2026-12-31"
+},
+{
+"id": "2612.50055",
+"url": "http://arxiv.org/abs/2612.50055v1",
+"title": "Language model personas express traits despite attenuated person-situation dynamics",
+"abstract": "Large language models are increasingly used as synthetic participants and human proxies in behavioural and social research, but whether prompted personas reproduce stable person-specific responses across situations remains unclear. Here we compare 600 identity-based personas for each of 11 model variants spanning seven language model families with 622 human participants across 62 matched situations. Prompted personas express recognisable trait differences, yet their personality states occupy a narrower and descriptively more socially desirable region of state space, show more trait-modular situation-state organisation in most models, and exhibit attenuated person-specific situational reactivity. In an open-weight model, trait information remains decodable but shows little situation-dependent reconfiguration, while perturbing trait-associated sparse features produces no more selective effects than matched random-feature controls. These findings show that personality-consistent expression does not by itself establish functional fidelity to human person-situation dynamics, limiting the use of prompted personas as proxies in simulations requiring behavioural heterogeneity.",
+"published": "2026-12-31",
+"authors": [
+"Qingyue Cai",
+"Xixian Yong",
+"Jianxun Lian",
+"Liming Jiang",
+"Xiao Zhou"
+],
+"cats": [
+"cs.AI",
+"cs.CL",
+"cs.CY"
+],
+"primary": "cs.AI",
+"relevance": 0.853,
+"matched": [],
+"added": "2027-01-01"
+},
+{
+"id": "2612.50504",
+"url": "http://arxiv.org/abs/2612.50504v1",
+"title": "What Aggregate Accuracy Hides in Multimodal Agent Memory",
+"abstract": "A single end-to-end accuracy mean has become the de facto gold standard for multimodal agent memory. Yet one summary score conflates mismatched setups, cancels opposing answer changes under aligned conditions, and hides errors across storage, retrieval, and reasoning. Direct inspection of stored textual claims neither generalizes across graphs, layered summaries, and visual pointers nor captures how retrieved images and text interact under bounded budgets. We introduce MM-MemAudit, an intervention-based framework that locates failures by testing how answers change under matched cutoffs and budgets, controlled image loads, and direct ground-truth history. Evaluating 11 systems and three open vision-language models across four benchmarks uncovers bottlenecks at every stage. In storage, once aligned cutoffs and captioners remove ranking reversals, five 8B summarization agents spend 3-4x as many write tokens across benchmarks yet fail to beat source-preserving LiteReopen across 20 comparisons, while raw pointers remain competitive under an 8K online cap. During retrieval on 8B WorldMemArena, raw frames raise mean accuracy by only 0.6 percentage points yet flip 20.8% of answers, with 76.5% canceling within subtasks. Controlled load tests show frames recover visual details but disrupt queries solvable from text alone. We therefore retrieve images only when text-only answers abstain, invoking images on 21.2% of queries while outperforming text-only and always-image retrieval by 2.8 and 1.7 percentage points on 2,987 held-out WorldMemArena queries. Finally, even when we supply completed state-transition histories directly on 8B WorldMemArena, 69%-83% of each system's errors persist. MM-MemAudit moves evaluation beyond single-score rankings toward answer-change and ground-truth history checks, guiding systems to preserve raw records, retrieve images selectively, and strengthen state reasoning.",
+"published": "2026-12-31",
+"authors": [
+"Congwen Liang",
+"Quan Zhou",
+"Yaoyu Jiang",
+"Zijun Long"
+],
+"cats": [
+"cs.CL",
+"cs.CV",
+"cs.IR",
+"cs.LG"
+],
+"primary": "cs.CL",
+"relevance": 0.861,
+"matched": [],
+"added": "2027-01-01"
+},
+{
+"id": "2612.49782",
+"url": "http://arxiv.org/abs/2612.49782v1",
+"title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+"abstract": "Language agents increasingly consolidate stored experiences to operate under bounded memory, yet consolidated memory is commonly evaluated by whether relevant information remains retrievable. We show that retrieval preservation does not imply preservation of the decisions supported by memory. Using a controlled intervention that holds target queries and outcome labels fixed while storing the same experiences in either original or consolidated form, we trace the effects of consolidation through the representation to retrieval to decision pathway. Aggregate retrieval success (Hit@3 of 87.06% in both conditions) and downstream accuracy remain nearly unchanged. Despite this aggregate stability, consolidation substantially reorganizes retrieved evidence and produces decision changes beyond ordinary repeat variability, with cross-condition disagreement exceeding same-memory disagreement by 5.24 percentage points in the primary configuration across five repeats (5.40 pooled across consumers). Crossed controls indicate that changes in retrieved-experience identity contribute more strongly to this instability than changes in representation alone. This instability concentrates on a reproducible subset of experiences: vulnerable instances recur 3.88 times above category-adjusted expectation under consumer-model substitution and 5.48 times under retriever substitution. A second labeling task with a different consolidation procedure exhibits the same pattern of excess decision disagreement. These findings show that preserving aggregate retrieval success and task accuracy does not guarantee preservation of individual decisions, motivating decision-level evaluation of consolidated memory systems.",
+"published": "2026-12-31",
+"authors": [
+"Unmesa Ray",
+"JeeWoong Park"
+],
+"cats": [
+"cs.AI",
+"cs.CC",
+"cs.CL"
+],
+"primary": "cs.AI",
+"relevance": 0.86,
+"matched": [],
+"added": "2027-01-01"
+},
+{
+"id": "2612.50226",
+"url": "http://arxiv.org/abs/2612.50226v1",
+"title": "When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory",
+"abstract": "Long-term dialogue assistants retrieve past turns across sessions, but semantic relevance does not determine whether or how a memory applies when ownership, participation, or revisions shift. Overlap-based pruners pass inapplicable turns, whereas LLM filters over-prune history or add high latency. Probing ten models across four architectures uncovers Late-Layer Applicability Collapse: although late reranker layers specialize for relevance ranking, final layers lose role separability relative to intermediate layers. We propose Task-Conditioned Applicability Learning (TCAL), which trains an intermediate-layer branch on decontaminated synthetic counterfactuals to classify seven pragmatic roles while preserving the frozen ranking. TCAL filters and selectively tags surviving memories and invokes a shared-trunk verifier for preference retractions. Across 9,076 official tasks on four public benchmarks and two LLMs, TCAL cuts Qwen3.5-27B BenchPreS misuse from 76.5% to 2.8% while lifting appropriate application to 83.6%. It improves the four-benchmark average over the strongest competing filter by 7.39 points on Qwen and 3.80 on Mistral-Nemo-12B at +11.6 ms overhead, keeping overall accuracy on LoCoMo and PersonaMem-v2 within 1.5 pp of unfiltered retrieval.",
+"published": "2026-12-31",
+"authors": [
+"Beichen Huang",
+"Zongxi Li",
+"Haoran Xie"
+],
+"cats": [
+"cs.CL",
+"cs.AI"
+],
+"primary": "cs.CL",
+"relevance": 0.885,
+"matched": [
+"persona + memory",
+"conversational memory"
+],
+"added": "2027-01-01"
+},
+{
+"id": "2612.50633",
+"url": "http://arxiv.org/abs/2612.50633v1",
+"title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
+"abstract": "Existing conversational memory architectures rely heavily on strong LLMs for history rewriting, retrieval planning, and exact reasoning. This dependence creates a sharp mismatch when one smaller local model must handle both memory construction and question answering. Across ten settings spanning three open-weight families, five published memory systems underperform raw-turn retrieval in 39 of 50 comparisons, including 13 of 15 at compact 1.7B-4B scales. We introduce EasyMem, which keeps bounded semantic interpretation in the local model while shifting verbatim storage, retrieval control, and formal verification to deterministic modules. EasyMem stores all turns verbatim alongside selective human-turn anchors, fuses both views without LLM planning, and combines a one-token semantic router with deterministic temporal alignment, participant scoping, and conditional symbolic verification. Across all ten settings, EasyMem improves over raw-turn retrieval by 2.2-13.2 percentage points and leads each setting's strongest external temporal baseline by 5.3-24.8 points, reaching up to 84.6% on LoCoMo and 81.8% on LongMemEval-S. Even at compact scale, end-to-end Qwen3-4B reaches 81.3% and 74.6%, beating every evaluated 8B external baseline. Code is available at https://github.com/Beichen-Hg/EasyMem.",
+"published": "2026-12-31",
+"authors": [
+"Beichen Huang",
+"Zongxi Li",
+"Haoran Xie"
+],
+"cats": [
+"cs.CL",
+"cs.AI",
+"cs.IR"
+],
+"primary": "cs.CL",
+"relevance": 0.918,
+"matched": [
+"conversational memory"
+],
+"added": "2027-01-01"
+},
+{
+"id": "2612.51072",
+"url": "http://arxiv.org/abs/2612.51072v1",
+"title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+"abstract": "Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a framework partitioning memory access by consumed inputs and output purpose into three independently designable, reusable units: Retrieve (R), Expand (E), and Decide (D). Changing the design unit requires evaluation to change in step: rather than relying mainly on question-answering (QA) accuracy, which entangles stages, we measure candidate-pool and final-delivery completeness on fixed upstream inputs alongside QA. With this distinction, redesigning HippoRAG 2 and SimpleMem through RED exposes attribution errors while surpassing both native systems in QA and cutting build-and-query API cost by over 92%. Across 18 single-pass cross-system combinations, R, E, and D main effects explain 88.8% of delivery variance, with ReFind-style expansion consistently beating deeper retrieval on multi-hop queries. Comparing pointwise rerankers, SetR-style prompting, and decision models inside D guides two systems: RED-Compose for multi-hop-heavy settings and RED-Direct when multi-hop queries are less common. Both surpass all three native baselines on the 469-question suite; on an expanded 997-question LoCoMo evaluation, RED-Compose leads all native baselines on both readers, cutting SimpleMem's frontier-reader cost by 56% overall and gaining +5.7-8.2 pp on all 280 multi-hop items. In designing memory access, the central question is no longer how to build a whole system from scratch, but how to design, advance, and compose R, E, and D.",
+"published": "2026-12-31",
+"authors": [
+"Achira Lin",
+"Chao Zhang"
+],
+"cats": [
+"cs.AI"
+],
+"primary": "cs.AI",
+"relevance": 0.859,
+"matched": [
+"long-term memory"
+],
+"added": "2027-01-01"
+},
+{
+"id": "2612.49604",
+"url": "http://arxiv.org/abs/2612.49604v1",
+"title": "Information-Constrained Memory Evolution for Self-Improving Language Agents",
+"abstract": "External memory helps language agents improve through experience without retraining their acting models, but seemingly useful lessons can harm decisions and repeated feedback can encourage overfitting. We aim to learn memory edits that improve task performance while controlling how much information the editor receives from reused feedback tasks. We propose Information-Constrained Memory Evolution (ICME), which evaluates each edit through its effect on the entire memory bank, keeping the acting model and retriever fixed. A limited-bit feedback channel trains the editor from evaluations of the same tasks before and after each edit, preserving the expected learning signal; after training, the editor updates fresh memory banks without evaluator feedback. In matched experiments with Qwen3-14B, ICME improves success rates over Auto-Dreamer by 3.9 percentage points on unseen ALFWorld tasks and 5.9 points on ScienceWorld. By linking feedback capacity to a bound on the final memory bank's expected overestimation of performance, this work provides a principled basis for learning from memory edits under repeated feedback reuse.",
+"published": "2026-12-31",
+"authors": [
+"Yiyi Lu",
+"Jiayi Qiu",
+"Wanru Shao",
+"Ruihan Zhu",
+"Saisai Hu",
+"Xander Zhang"
+],
+"cats": [
+"cs.LG"
+],
+"primary": "cs.LG",
+"relevance": 0.872,
+"matched": [],
+"added": "2027-01-01"
+},
+{
+"id": "2612.50396",
+"url": "http://arxiv.org/abs/2612.50396v1",
+"title": "CytoMemOmics: A Memory-Augmented Virtual Cell Agent for Multi-Omics Cytokine Perturbation Response Prediction",
+"abstract": "Virtual cell models aim to predict how cells respond to perturbations. Cytokine perturbations activate receptor-mediated signaling pathways that regulate gene expression and downstream protein changes, which are important to immune responses and intercellular communication. Despite recent advances in predicting transcriptional responses, modeling how cytokine signals propagate and induce changes across modalities remains challenging. Here, we introduce CytoMemOmics, a memory-augmented virtual cell agent for multi-omics cytokine perturbation response prediction. Mechanism Memory captures shared signaling mechanisms from biological priors and adapts signal propagation to the cellular context. Experiment Memory retrieves and aggregates historical experimental responses across donors and perturbation conditions to guide response prediction. Building on a multimodal Transformer, CytoMemOmics jointly predicts perturbation responses in the transcriptome, surface proteome, and secretome. The agent selectively revises predictions using experimental evidence and can revisit Mechanism Memory based on feedback. Across seven datasets spanning three modalities, CytoMemOmics achieves competitive or superior performance. On Parse10M, CytoMemOmics achieves a Pearson delta correlation of 0.862, outperforming all evaluated baselines. Ablation studies further demonstrate the complementary contributions of the two memory modules.",
+"published": "2026-12-31",
+"authors": [
+"Yuanpeng Gao",
+"Chengpeng Hu",
+"Calvin Yu-Chian Chen"
+],
+"cats": [
+"cs.LG"
+],
+"primary": "cs.LG",
+"relevance": 0.728,
+"matched": [
+"memory-augmented"
+],
+"added": "2027-01-01"
+},
+{
+"id": "2612.51073",
+"url": "http://arxiv.org/abs/2612.51073v1",
+"title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+"abstract": "AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text and mock APIs. We introduce PersonalOSWorld, an executable benchmark for evaluating persistent personal agents in real computer environments. Built over 46 persistent personal worlds (each seeded with roughly a year of evolving cross-application history across 12+ coupled desktop and web applications), PersonalOSWorld comprises 102 multi-session tasks spanning 4-8 sessions without artificial memory shortcuts. Agents operate directly over real graphical interfaces while interacting with a realistic, non-omniscient user simulator that models clarification, delayed owner availability, and social pressure to bypass standing household or financial rules. Evaluation assesses both partial progress (Subtask Pass Rate) and strict full-task resolution (Overall Pass Rate) under fail-closed authorization and safety vetoes. Across 8 frontier multimodal models, even the strongest system (GPT-6.3 Astra) reaches 64.7% Subtask Pass Rate and only 24.5% Overall Pass Rate, exposing a steep safety-capability cliff where authorization lapses and sycophancy under owner pressure separate trustworthy personal stewards from raw GUI executors.",
+"published": "2026-12-31",
+"authors": [
+"Zheng Jiang",
+"Fang Niu",
+"Deyao Hong",
+"Yong Yan",
+"Houde Qian",
+"Bo Peng",
+"Huan-ang Gao",
+"Lifeng Sun"
+],
+"cats": [
+"cs.CL",
+"cs.CV"
+],
+"primary": "cs.CL",
+"relevance": 0.841,
+"matched": [
+"persona + memory"
+],
+"added": "2027-01-01"
+},
+{
+"id": "2612.51000",
+"url": "http://arxiv.org/abs/2612.51000v1",
+"title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+"abstract": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call. Its joint cross-modal recall credits each modality only above its own per-query median and delivers whole units with raw media, while conservative consolidation merges repeats and supersedes revisions without deleting any unit. On nine text, multimodal and omni-modal benchmarks, SuperMem has the best average against 13 memory baselines on each of three frozen backbones, with a mean margin of 9.5 points over the strongest. Our software and data are publicly available at https://github.com/LHRLAB/SuperMem.",
+"published": "2026-12-31",
+"authors": [
+"Haoran Luo",
+"Yifan Zhu",
+"Mohan Zhu",
+"Kaiwen Xue",
+"Fangyu Hao",
+"Yu Feng",
+"Luu Anh Tuan"
+],
+"cats": [
+"cs.AI"
+],
+"primary": "cs.AI",
+"relevance": 0.893,
+"matched": [
+"long-term memory"
+],
+"added": "2027-01-01"
+},
+{
+"id": "2612.49216",
+"url": "http://arxiv.org/abs/2612.49216v1",
+"title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+"abstract": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head rows across turns. To address this limitation, we formulate the cross-turn LM-head caching problem and introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference. By exploiting contextual continuity across dialogue turns, SLMCoach selectively retains LM-head rows with high reuse potential and incrementally updates a budget-constrained cache, reducing redundant parameter movement across consecutive queries. Empirical evaluations on a multi-turn dialogue benchmark demonstrate that SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5% while maintaining response fidelity relative to full-head inference. At matched response fidelity, SLMCoach further reduces LM-head data movement by 7.5x compared with query-isolated loading. These results highlight the benefit of exploiting cross-turn reuse for resource-constrained SLM inference.",
+"published": "2026-12-30",
+"authors": [
+"Shih-Hsuan Chiu",
+"Ming-Syan Chen"
+],
+"cats": [
+"cs.AI",
+"cs.LG"
+],
+"primary": "cs.AI",
+"relevance": 0.858,
+"matched": [],
+"added": "2027-01-01"
+},
+{
+"id": "2612.49247",
+"url": "http://arxiv.org/abs/2612.49247v1",
+"title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+"abstract": "Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check caught 7, the offline verifier 9, and the offline verifier given an export the auditor kept 15; we state the two attacks no check can catch and why. An erasure removed a person from rows, indexes, vectors, caches, logs and later exports, while their bytes stayed in the database files until VACUUM FULL, in the write-ahead log and in earlier backups; we quantify each. Causal chains and past states were rebuilt exactly in all sampled cases. A suspended agent started no further action in 50 trials and stopped within 5 ms at the median; access ended within 8 ms of an identity provider's deprovisioning call. One agent's record of ten million events was verified offline in 189 s with 58 MB of memory. The experiments found five defects, all fixed before publication, including an incident clock that was late for DORA final reports in 8.2% of cases and a verifier that could not see an event hidden as erased. Arize Phoenix and Langfuse, two widely used observability platforms, reported neither edited nor deleted traces and offer no way to check their records independently. All scripts and raw results are published.",
+"published": "2026-12-30",
+"authors": [
+"Mir Arshad Ali Talpur"
+],
+"cats": [
+"cs.AI"
+],
+"primary": "cs.AI",
+"relevance": 0.752,
+"matched": [
+"persona + memory"
+],
+"added": "2027-01-01"
+},
+{
+"id": "2612.49238",
+"url": "http://arxiv.org/abs/2612.49238v1",
+"title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+"abstract": "Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms, with no demonstrations, no hand-coded navigation rules and no test-time weight updates, and find that its reference controller never needs the predictor at control time. A reward-free world model pairs a patch encoder with a gated local predictor (60,680 weights on RGB images). A simplified anticipatory classifier system (ACS2-ego) learns 27 to 35 readable egocentric rules by trial and error in a small empty room, then freezes them. An episodic graph assigns adjacent subgoals to these frozen reflexes and triggers a generic interaction primitive without object labels. On five fresh seeds, evaluated with success criteria fixed in advance, the agent solves 100% of test episodes on all eight non-FourRooms tasks and reaches 64.0% (symbolic) and 66.8% (RGB) on FourRooms, whereas a PPO baseline and a frozen LeJEPA (SIGReg) + PPO baseline trained on the same empty room remain at 0.0% on all DoorKey and Unlock tasks. The only active neural module is the 7,760-weight RGB encoder. Ablations show that a one-step predictor prior degrades control, whereas a softly localised egocentric state removes classifier fragility. Accurate latent prediction and effective control are therefore distinct properties: on safe worlds without costly contact, frozen reflexes and episodic memory suffice, and prediction should matter in risky worlds or imagined rollouts. Full-grid observations, grid-specific engineering and non-matched baseline budgets define the scope of these results.",
+"published": "2026-12-30",
+"authors": [
+"Olivier Sagit"
+],
+"cats": [
+"cs.LG",
+"cs.NE",
+"cs.RO"
+],
+"primary": "cs.LG",
+"relevance": 0.771,
+"matched": [
+"episodic memory"
+],
+"added": "2027-01-01"
 }
 ]
